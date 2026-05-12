@@ -46,25 +46,34 @@ Aplikasi ini dirancang untuk memenuhi seluruh kriteria penilaian UTS :
 
 ## 📸 Tangkapan Layar Aplikasi (Screenshots)
 
-### 1. Halaman Login
+### 1. Halaman Login (Autentikasi & Validasi Form)
 
-*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
-![Halaman Login](screenshots/login_page.png)
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/dd1b1f27-8e9d-4bc7-95d4-f5b0e8a52b24" />      <img width="200" alt="image" src="https://github.com/user-attachments/assets/2a3a2111-2f82-4426-ad2b-6b89c21ab472" />      <img width="200" alt="image" src="https://github.com/user-attachments/assets/6f2e2844-267d-4cc2-b3fc-f459f37e7307" />
 
-### 2. Halaman Home
 
-*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
-![Halaman Home](screenshots/home_page.png)
 
-### 3. Halaman Profil (View Mode)
+### 2. Halaman Home (Data Dummy Aktivitas)
 
-*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
-![Halaman Profil View](screenshots/profile_view.png)
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/c1b05ce0-243b-41b9-9705-d40c50a13462" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/0622c0ae-fb21-4d6f-824a-4d18c51c0a86" />      <img width="200" alt="image" src="https://github.com/user-attachments/assets/c71e1ea4-3c24-487b-ac6b-3271834ee305" />
 
-### 4. Halaman Profil (Edit Mode & Validasi)
 
-*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
-![Halaman Profil Edit](screenshots/profile_edit.png)
+
+### 3. Halaman Profil (View Mode & Edit Profil)
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/697595e0-a177-4396-b743-0f4174e00554" />      
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/22a61d77-8619-41c5-ae58-c0401b49a261" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/2127b1f7-6c0c-4aa0-a78c-b4ee9695e6b9" />
+
+
+
+### 4. Halaman Profil (Reset Data & Logout)
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/72b979f2-211d-4175-b68d-796aadf57bad" /> 
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/9796ee04-3bea-48dc-a14f-0dff42bfe952" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/f0eb2e7b-0a99-4ce3-88f2-e33fdfda4f7d" />
+
+
 
 ---
 
@@ -107,4 +116,9 @@ uts_mobile_flutter_muhammadfahmifaisal/
     ```
 
 ---
+
+## Link Laporan Jurnal
+https://drive.google.com/drive/folders/1Tep3IKvYoeqmv0w1bSveGk4Gtmrx3JBG?usp=sharing
+
+
 *Proyek ini diajukan untuk memenuhi tugas Ujian Tengah Semester (UTS) PraktikumPemrograman Mobile di Institut Teknologi Garut.*
