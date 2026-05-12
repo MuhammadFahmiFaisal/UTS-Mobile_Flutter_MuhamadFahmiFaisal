@@ -1,11 +1,9 @@
-# Portal Mahasiswa - Aplikasi UTS Pemrograman Mobile 📱
-
+# Aplikasi Portal Mahasiswa
 Aplikasi Portal Mahasiswa berbasis Flutter yang dibuat untuk memenuhi penilaian **Ujian Tengah Semester (UTS) Pemrograman Mobile**. Aplikasi ini mengimplementasikan konsep Autentikasi Form, Routing & Navigasi Antar Halaman, Manajemen State Reaktif dengan Provider, Validasi Input, serta Simulasi Operasi CRUD (Create, Read, Update, Delete) Lokal.
 
 ---
 
-## 👤 Identitas Mahasiswa
-
+## Identitas Mahasiswa
 * **Nama Lengkap:** Muhammad Fahmi Faisal
 * **NIM:** 2306061
 * **Kelas:** Teknik Informatika - B
@@ -14,7 +12,7 @@ Aplikasi Portal Mahasiswa berbasis Flutter yang dibuat untuk memenuhi penilaian 
 
 ---
 
-## 🌟 Kepatuhan Kriteria Penilaian UTS
+## Kepatuhan Kriteria Penilaian UTS
 
 Aplikasi ini dirancang untuk memenuhi seluruh kriteria penilaian UTS secara presisi:
 
@@ -44,7 +42,7 @@ Aplikasi ini dirancang untuk memenuhi seluruh kriteria penilaian UTS secara pres
 
 ---
 
-## 📸 Tangkapan Layar Aplikasi (Screenshots)
+## Tangkapan Layar Aplikasi (Screenshots)
 
 ### 1. Halaman Login
 
@@ -68,7 +66,7 @@ Aplikasi ini dirancang untuk memenuhi seluruh kriteria penilaian UTS secara pres
 
 ---
 
-## 🛠️ Struktur Folder Proyek (RPL Clean Architecture)
+## Struktur Folder Proyek (RPL Clean Architecture)
 
 Proyek ini mengadopsi pola pemisahan logika dan tampilan yang sangat rapi:
 
@@ -89,7 +87,7 @@ uts_mobile_flutter_muhammadfahmifaisal/
 
 ---
 
-## 🚀 Cara Menjalankan Aplikasi
+## Cara Menjalankan Aplikasi
 
 1. Pastikan Flutter SDK telah terinstal dengan baik di sistem Anda.
 2. Buka folder proyek ini menggunakan terminal atau IDE pilihan Anda (VS Code / Android Studio).
