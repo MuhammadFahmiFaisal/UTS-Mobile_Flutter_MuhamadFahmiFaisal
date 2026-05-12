@@ -1,0 +1,110 @@
+# Portal Mahasiswa - Aplikasi UTS Pemrograman Mobile 📱
+
+Aplikasi Portal Mahasiswa berbasis Flutter yang dibuat untuk memenuhi penilaian **Ujian Tengah Semester (UTS) Pemrograman Mobile**. Aplikasi ini mengimplementasikan konsep Autentikasi Form, Routing & Navigasi Antar Halaman, Manajemen State Reaktif dengan Provider, Validasi Input, serta Simulasi Operasi CRUD (Create, Read, Update, Delete) Lokal.
+
+---
+
+## 👤 Identitas Mahasiswa
+
+* **Nama Lengkap:** Muhammad Fahmi Faisal
+* **NIM:** 2306061
+* **Kelas:** Teknik Informatika - B
+* **Instansi Kampus:** Institut Teknologi Garut (ITG)
+* **Dosen Pengampu:** Sigit Hudawiguna, S.Kom., M.Kom.
+
+---
+
+## 🌟 Kepatuhan Kriteria Penilaian UTS
+
+Aplikasi ini dirancang untuk memenuhi seluruh kriteria penilaian UTS secara presisi:
+
+1. **Halaman Login (Autentikasi & Validasi Form)**
+    * Form input Alamat Email dan Kata Sandi.
+    * Validasi email menggunakan pola Regex standar (`emailFormat` valid).
+    * Validasi kata sandi minimal 6 karakter.
+    * Pesan peringatan dinamis (*Validator*) jika kolom kosong atau format tidak sesuai.
+2. **Routing & Navigator (Minimal 3 Halaman)**
+    * `Login Page` (Rute: `/login`)
+    * `Home Page` (Rute: `/home`)
+    * `Profile Page` (Rute: `/profile`)
+    * Menggunakan konfigurasi Named Routes terpusat di `main.dart` dengan pembersihan stack halaman saat keluar sesi (*logout*).
+3. **ListView Halaman Home (Penyajian Data Kolektif)**
+    * Menampilkan data perkuliahan dan aktivitas akademik nyata menggunakan `ListView.builder`.
+    * Setiap elemen list dikemas di dalam widget `ExpansionTile` yang elegan untuk menampilkan detail deskripsi, kategori, dan waktu perkuliahan.
+4. **Halaman Profile & CRUD Sederhana (Manajemen Data)**
+    * **Create (BUAT):** Mensimulasikan inisialisasi awal instansi objek data `UserModel` baru saat provider diaktifkan pertama kali di memori RAM, serta penciptaan objek baru secara dinamis menggunakan konstruktor `UserModel` dan metode `copyWith()`.
+    * **Read (BACA):** Membaca dan menampilkan data profil mahasiswa (Nama, NIM, Email, No HP, Konsentrasi) secara *real-time* dari status *state management*.
+    * **Update (EDIT):** Mengubah data profil secara interaktif melalui form isian khusus yang dilengkapi validator input.
+    * **Delete/Reset (HAPUS):** Menyediakan fitur *Reset Profil* untuk menghapus modifikasi data aktif dan mengembalikan nilai profil ke pengaturan kosong bawaan default.
+5. **State Management & Simulasi Penyimpanan (State/Local Variable)**
+    * Mengimplementasikan pustaka **`provider`** untuk mengelola status otorisasi (`AuthProvider`) dan data informasi pengguna (`ProfileProvider`) secara reaktif tanpa database eksternal.
+6. **Desain UI/UX Modern**
+    * Palet warna harmonis bertema **Deep Purple & Indigo** yang memberikan impresi profesional dan bersih.
+    * Penerapan tombol navigasi kembali (*Back Button*) defensif di halaman profil guna mencegah bug layar kosong/blank jika terjadi *hot-restart*.
+
+---
+
+## 📸 Tangkapan Layar Aplikasi (Screenshots)
+
+### 1. Halaman Login
+
+*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
+![Halaman Login](screenshots/login_page.png)
+
+### 2. Halaman Home
+
+*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
+![Halaman Home](screenshots/home_page.png)
+
+### 3. Halaman Profil (View Mode)
+
+*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
+![Halaman Profil View](screenshots/profile_view.png)
+
+### 4. Halaman Profil (Edit Mode & Validasi)
+
+*Silakan ganti placeholder gambar di bawah ini dengan tangkapan layar emulator Anda.*
+![Halaman Profil Edit](screenshots/profile_edit.png)
+
+---
+
+## 🛠️ Struktur Folder Proyek (RPL Clean Architecture)
+
+Proyek ini mengadopsi pola pemisahan logika dan tampilan yang sangat rapi:
+
+```text
+uts_mobile_flutter_muhammadfahmifaisal/
+├── lib/
+│   ├── models/
+│   │   └── user_model.dart       # Model struktur data profil mahasiswa
+│   ├── providers/
+│   │   ├── auth_provider.dart    # Simulasi state login/logout
+│   │   └── profile_provider.dart # Simulasi CRUD & state data mahasiswa
+│   ├── screens/
+│   │   ├── home_screen.dart      # Halaman utama dengan ListView aktivitas
+│   │   ├── login_screen.dart     # Halaman login dengan validasi form
+│   │   └── profile_screen.dart   # Halaman detail & edit biodata (CRUD)
+│   └── main.dart                 # Konfigurasi rute, provider, dan entry-point aplikasi
+```
+
+---
+
+## 🚀 Cara Menjalankan Aplikasi
+
+1. Pastikan Flutter SDK telah terinstal dengan baik di sistem Anda.
+2. Buka folder proyek ini menggunakan terminal atau IDE pilihan Anda (VS Code / Android Studio).
+3. Jalankan perintah berikut di terminal untuk memasang seluruh dependensi:
+
+    ```bash
+    flutter pub get
+    ```
+
+4. Hubungkan perangkat emulator (Android/iOS) atau browser Chrome.
+5. Mulai jalankan aplikasi menggunakan perintah:
+
+    ```bash
+    flutter run
+    ```
+
+---
+*Proyek ini diajukan untuk memenuhi tugas Ujian Tengah Semester (UTS) PraktikumPemrograman Mobile di Institut Teknologi Garut.*
