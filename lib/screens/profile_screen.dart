@@ -47,14 +47,36 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   void _saveProfile() {
     if (_formKey.currentState!.validate()) {
-      // Jalankan proses update data (Simulasi Update dalam CRUD) di ProfileProvider
-      Provider.of<ProfileProvider>(context, listen: false).updateProfile(
-        name: _nameController.text.trim(),
-        email: _emailController.text.trim(),
-        phone: _phoneController.text.trim(),
-        konsentrasi: _konsentrasiController.text.trim(),
-        nim: _nimController.text.trim(),
-      );
+      final profileProvider = Provider.of<ProfileProvider>(context, listen: false);
+      
+      // List untuk menampung data pengujian response time
+      final List<int> responseTimes = [];
+      
+      debugPrint("=== MEMULAI PENGUJIAN KINERJA SINKRONISASI DATA (10 KALI) ===");
+      
+      for (int i = 1; i <= 10; i++) {
+        final startTime = DateTime.now();
+
+        // proses update data
+        profileProvider.updateProfile(
+          name: _nameController.text.trim(),
+          email: _emailController.text.trim(),
+          phone: _phoneController.text.trim(),
+          konsentrasi: _konsentrasiController.text.trim(),
+          nim: _nimController.text.trim(),
+        );
+
+        final endTime = DateTime.now();
+
+        final responseTime = endTime.difference(startTime).inMilliseconds;
+        responseTimes.add(responseTime);
+
+        debugPrint("Response Time (Pengujian ke-$i): $responseTime ms");
+      }
+      
+      final averageResponseTime = responseTimes.reduce((a, b) => a + b) / responseTimes.length;
+      debugPrint("Rata-rata Response Time: ${averageResponseTime.toStringAsFixed(2)} ms");
+      debugPrint("=============================================================");
 
       setState(() {
         _isEditing = false;
@@ -62,13 +84,25 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: const Row(
+          content: Row(
             children: [
-              Icon(Icons.check_circle_outline, color: Colors.white),
-              SizedBox(width: 12),
-              Text(
-                'Profil berhasil diperbarui!',
-                style: TextStyle(fontWeight: FontWeight.w600),
+              const Icon(Icons.check_circle_outline, color: Colors.white),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Text(
+                      'Profil berhasil diperbarui!',
+                      style: TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                    Text(
+                      'Pengujian Kinerja (10x): Rerata ${averageResponseTime.toStringAsFixed(2)} ms',
+                      style: const TextStyle(fontSize: 12, color: Colors.white70),
+                    ),
+                  ],
+                ),
               ),
             ],
           ),
